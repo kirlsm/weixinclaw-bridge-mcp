@@ -1,0 +1,9 @@
+node_modules/
+state.enc
+bridge.db*
+logs/
+media/
+*.log
+*.tmp
+.env
+.env.*

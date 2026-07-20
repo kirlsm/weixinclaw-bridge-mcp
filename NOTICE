@@ -1,0 +1,5 @@
+This project implements the public Weixin iLink protocol documented and shipped
+in Tencent's @tencent-weixin/openclaw-weixin package (version 2.4.6), licensed
+under the MIT License.
+
+This project does not include, install, or run OpenClaw.
