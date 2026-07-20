@@ -1,6 +1,20 @@
-# 微信 Claw MCP 桥接器——干净发行版
+# 微信 Claw MCP 桥接器——纯净发行版
 
-这是一个不依赖 OpenClaw 的 Windows 本机微信桥接器。每位使用者都需要在自己的电脑上扫码登录，并生成只属于自己的 MCP Token。本目录不包含发布者的登录状态、消息历史、Token 或其他个人配置。
+中文 | [English](README_EN.md)
+
+一个不安装、不启动也不调用 OpenClaw 的 Windows 本机微信桥接器。它将微信 Claw 同时连接到 Web Chat、Codex、Claude Desktop、Claude Code、Cursor 和其他 MCP 客户端，支持文本、图片和普通文件双向收发。
+
+这是可直接分发的纯净运行版：仓库不包含发布者的登录状态、MCP Token、消息历史、数据库、日志、媒体文件、真实微信用户 ID 或其他个人配置。每位使用者都必须在自己的电脑上扫码登录并生成本机配置。
+
+## 项目特点
+
+- 不依赖 OpenClaw，直接连接微信 iLink 服务。
+- 同时支持 Web Chat、Streamable HTTP MCP 和 stdio MCP。
+- 多 Agent 共享同一个本机会话，并通过 `[项目名] 消息内容` 区分来源。
+- Web 页面固定使用 `[Web]` 前缀。
+- 服务仅监听 `127.0.0.1`，不会直接暴露到局域网或公网。
+- 消息正文加密保存，登录状态由 Windows DPAPI 保护。
+- 图片和文件以明文保存，便于本机直接使用。
 
 ## 支持的使用方式
 
@@ -251,3 +265,7 @@ restart.bat
 ```
 
 如果 Agent 连接失败，请依次确认：服务处于运行状态、配置使用绝对路径、Token 来自当前电脑、端口仍为 `17890`。
+
+## 十二、许可证
+
+本项目采用 [MIT License](LICENSE)。
